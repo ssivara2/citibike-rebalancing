@@ -43,7 +43,7 @@ An LLM (through Groq) can turn the results into short notes for the team. The mo
 ## Run it locally
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/citibike-rebalancing.git
+git clone https://github.com/ssivara2/citibike-rebalancing.git
 cd citibike-rebalancing
 pip install -r requirements.txt
 streamlit run app.py
