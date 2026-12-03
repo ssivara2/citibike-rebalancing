@@ -43,23 +43,17 @@ An LLM (through Groq) can turn the results into short notes for the team. The mo
 ## Run it locally
 
 ```bash
-git clone <your repo URL>
-cd <repo folder>
+git clone https://github.com/YOUR-USERNAME/citibike-rebalancing.git
+cd citibike-rebalancing
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-To turn on the team notes, create `.streamlit/secrets.toml` with:
-
-```toml
-GROQ_API_KEY = "your-key-here"
-```
-
-Never commit this file. On Streamlit Cloud, paste the same line into the app's Secrets settings instead.
+The app works without a key. To turn on the team notes, add your Groq key to `.streamlit/secrets.toml` as `GROQ_API_KEY = "your-key"`.
 
 ## To retrain
 
-Open `Project_Code.ipynb` in Google Colab and run all cells. The last cell saves `model.pkl` and `requirements.txt` with matching package versions. Upload both to this repo.
+Run `Project_Code.ipynb` in Google Colab. It saves a new `model.pkl` and `requirements.txt` to upload here.
 
 ## Limitations
 
