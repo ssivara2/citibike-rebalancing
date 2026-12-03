@@ -1,0 +1,12 @@
+# Raw Citi Bike downloads are too big for GitHub
+*.zip
+*.csv
+
+# Keys and passwords
+.streamlit/secrets.toml
+.env
+
+# Python and notebook clutter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
